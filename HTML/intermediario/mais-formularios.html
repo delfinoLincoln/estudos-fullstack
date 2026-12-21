@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Formulários </title>
+</head>
+
+<body>
+    <h1>Mais Formulários</h1>
+
+    <form action="processa.html" method="get">
+
+        <h2>Label</h2>
+        <!--
+                label - legenda
+                for - para
+            -->
+
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome">
+
+        <label for="email">Email: </label>
+        <input type="text" name="email" id="email">
+
+        <h2>Mais elementos de formulario</h2>
+
+        Genero <br>
+        <input type="radio" name="genero" value="feminino"> feminino <br>
+        <input type="radio" name="genero" value="masculino"> masculino
+        <br><br>
+
+        Estilo Musical <br>
+        <input type="checkbox" name="estilo" value="rock" id="rock">
+        <label for="rock">ROCK N' ROLL</label>
+        <input type="checkbox" name="estilo" value="mpb" id="mpb">
+        <label for="mpb">MPB</label>
+        <input type="checkbox" name="estilo" value="pop" id="pop">
+        <label for="pop">POP</label>
+
+        <br><br>
+
+        Estado:
+        <select name="estado">
+            <option value="">Selecione</option>
+            <option value="sp">São Paulo</option>
+            <option value="rj">Rio de Janeiro</option>
+            <option value="pr">Paraná</option>
+        </select>
+
+        <br><br>
+        Upload de arquivo:
+        <input type="file">
+
+        <br><br>
+        <input type="submit" value="cadastrar">
+    </form>
+
+    <form action="">
+        <h2>Fieldset & Legend</h2>
+
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label for="nome2">Nome: </label>
+            <input type="text" name="nome" id="nome2">
+
+            <label for="email2">Email: </label>
+            <input type="text" name="email" id="email2">
+
+        </fieldset>
+    </form>
+</body>
+
+</html>

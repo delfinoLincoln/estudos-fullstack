@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Tabelas</title>
+
+        <!--<style>
+            table, td, th {
+                border: 1px solid black;
+            }
+        </style>
+        -->
+    </head>
+
+    <!--
+        table -> tabela
+        tr -> table row - linha da tabela
+        td -> table data - datas da tabela
+        th -> table header - cabeçalho da tabela
+    -->
+    
+    <!-- usando border apenas para fins de estudo, futuramente usar CSS-->
+        <table border="1">
+            <tr>
+                <th>Produto</th>
+                <th>Quantidade</th>
+                <th>Preço</th>
+            </tr>
+            
+            <tr>
+                <td>Notebook</td>
+                <td>1</td>
+                <td>R$ 2000</td>
+            </tr>
+            <tr>
+                <td>Tablet</td>
+                <td>1</td>
+                <td>R$ 1000</td>
+            </tr>
+
+            <!--
+                colspan -> extensão da coluna
+                rowspan -> extensão da linha
+            -->
+
+            <tr>
+                <td rowspan="2">Desconto</td>
+                <td colspan="2">Cupom 1 - R$ 20</td>
+            </tr>
+
+            <tr>
+                <td colspan="2">Cupom 2 - R$ 20</td>
+            </tr>
+        </table>
+    </body>
+</html>
